@@ -689,12 +689,12 @@
       "out": 0.5
     },
     "gpt-5.6": {
-      "in": 4.0,
-      "out": 20.0
+      "in": 5.0,
+      "out": 30.0
     },
     "gpt-5.6-sol": {
-      "in": 4.0,
-      "out": 20.0
+      "in": 5.0,
+      "out": 30.0
     },
     "gpt-5.6-terra": {
       "in": 2.0,
@@ -717,12 +717,12 @@
       "out": 75.0
     },
     "daybreak-blue-latest": {
-      "in": 4.0,
-      "out": 20.0
+      "in": 5.0,
+      "out": 30.0
     },
     "gpt-daybreak-blue-latest": {
-      "in": 4.0,
-      "out": 20.0
+      "in": 5.0,
+      "out": 30.0
     },
     "chat-latest": {
       "in": 5.0,
@@ -894,11 +894,11 @@
     },
     "voxtral-small-2507": {
       "in": 0.1,
-      "out": 0.4
+      "out": 0.3
     },
     "voxtral-small-latest": {
       "in": 0.1,
-      "out": 0.4
+      "out": 0.3
     },
     "zai-glm-5-2": {
       "in": 1.4,
@@ -916,11 +916,19 @@
       "in": 0.15,
       "out": 0.5
     },
+    "zai-glm-5-4": {
+      "in": 1.4,
+      "out": 4.4
+    },
     "zai-glm-5": {
       "in": 1.4,
       "out": 4.4
     },
     "zai-glm-latest": {
+      "in": 1.4,
+      "out": 4.4
+    },
+    "glm-5-latest": {
       "in": 1.4,
       "out": 4.4
     },
@@ -1309,8 +1317,8 @@
       "out": 25.0
     },
     "gemini-4-argon": {
-      "in": 2.0,
-      "out": 10.0
+      "in": 4.0,
+      "out": 20.0
     },
     "gpt-6.1-terra": {
       "in": 1.0,
@@ -1337,8 +1345,8 @@
       "out": 40.0
     },
     "gemini-4-carbon": {
-      "in": 2.0,
-      "out": 10.0
+      "in": 4.0,
+      "out": 20.0
     },
     "gemini-decision-1": {
       "in": 0.1,
@@ -1387,6 +1395,10 @@
     "gpt-6.1-sol-healthcare": {
       "in": 2.0,
       "out": 10.0
+    },
+    "gemini-4-live": {
+      "in": 0.75,
+      "out": 4.5
     },
     "gemini-2.0-flash-exp-image-generation": {
       "in": 0.0,
@@ -1645,5 +1657,5 @@
       "out": 10.0
     }
   },
-  "generated_at": "2026-11-30T06:39:11Z"
+  "generated_at": "2026-12-07T06:38:05Z"
 }
