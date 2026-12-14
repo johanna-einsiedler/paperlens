@@ -4,28 +4,28 @@
   "providers": {
     "openai": [
       {
+        "value": "gpt-6.3-astra",
+        "label": "GPT-6.3 Astra",
+        "vision": true
+      },
+      {
+        "value": "gpt-6.3-astra-healthcare",
+        "label": "GPT-6.3 Astra Healthcare",
+        "vision": true
+      },
+      {
+        "value": "gpt-6-luna-healthcare",
+        "label": "GPT-6 Luna Healthcare",
+        "vision": true
+      },
+      {
+        "value": "gpt-6.1-terra-healthcare",
+        "label": "GPT-6.1 Terra Healthcare",
+        "vision": true
+      },
+      {
         "value": "gpt-live-1.1",
         "label": "GPT Live 1.1",
-        "vision": true
-      },
-      {
-        "value": "gpt-6.2-sol",
-        "label": "GPT-6.2 Sol",
-        "vision": true
-      },
-      {
-        "value": "gpt-6.2-sol-healthcare",
-        "label": "GPT-6.2 Sol Healthcare",
-        "vision": true
-      },
-      {
-        "value": "gpt-6.2-astra-healthcare",
-        "label": "GPT-6.2 Astra Healthcare",
-        "vision": true
-      },
-      {
-        "value": "gpt-6.2-astra",
-        "label": "GPT-6.2 Astra",
         "vision": true
       }
     ],
@@ -1360,6 +1360,10 @@
       "in": 0.0,
       "out": 0.0
     },
+    "gpt-6.3-astra": {
+      "in": 8.0,
+      "out": 40.0
+    },
     "gpt-6.2-astra": {
       "in": 8.0,
       "out": 40.0
@@ -1399,6 +1403,18 @@
     "gemini-4-live": {
       "in": 0.75,
       "out": 4.5
+    },
+    "gemini-nano-banana-3": {
+      "in": 1.5,
+      "out": 7.5
+    },
+    "gemini-transcribe-1": {
+      "in": 1.25,
+      "out": 7.5
+    },
+    "gemini-transcribe-live-1": {
+      "in": 2.5,
+      "out": 15.0
     },
     "gemini-2.0-flash-exp-image-generation": {
       "in": 0.0,
@@ -1657,5 +1673,5 @@
       "out": 10.0
     }
   },
-  "generated_at": "2026-12-07T06:38:05Z"
+  "generated_at": "2026-12-14T06:44:35Z"
 }
